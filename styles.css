@@ -231,3 +231,8 @@ a.webtools-card:hover {
 }
 
 /* v2: grid de apps EE Web Tools */
+
+/* Figuras centralizadas (fig-align="center"): legenda centralizada junto com a imagem */
+.quarto-figure-center > figure > figcaption {
+  text-align: center;
+}
