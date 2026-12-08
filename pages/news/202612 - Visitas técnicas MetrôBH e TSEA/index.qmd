@@ -1,0 +1,41 @@
+---
+title: '<span class="lang-pt">Visitas técnicas — MetrôBH e TSEA</span><span class="lang-en">Technical visits — MetrôBH and TSEA</span>'
+description: '<span class="lang-pt">A turma de Sistemas Elétricos Industriais (ELE618) conheceu de perto a manutenção do metrô e a fabricação de transformadores de potência</span><span class="lang-en">The Industrial Electrical Systems class (ELE618) got a close look at metro maintenance and power transformer manufacturing</span>'
+author: "Thales Maia"
+date: "2026-12-08"
+categories: [Notícias, Ensino]
+image: "visita-metrobh.jpg"
+draft: false
+---
+
+<span class="lang-pt">Neste semestre, a turma de [Sistemas Elétricos Industriais (ELE618)](/pages/teaching/graduacao/ele618/) saiu da sala de aula para duas visitas técnicas: ao **MetrôBH** e à **TSEA Energia**. As visitas foram muito proveitosas: os alunos tiveram a oportunidade de conhecer na prática um processo industrial, ver de perto equipamentos de grande porte e se preparar para entrar no mercado de trabalho.</span><span class="lang-en">This semester, the [Industrial Electrical Systems (ELE618)](/pages/teaching/graduacao/ele618/) class left the classroom for two technical visits: to **MetrôBH** and to **TSEA Energia**. The visits were very worthwhile: the students had the chance to see an industrial process in practice, get a close look at large equipment and prepare to enter the job market.</span>
+
+<figure style="text-align: center;">
+
+![](visita-metrobh.jpg){width=80%}
+
+<figcaption>
+
+<span class="lang-pt">Fig. 1 — Visita ao MetrôBH: os veículos de manutenção da via.</span><span class="lang-en">Fig. 1 — Visit to MetrôBH: the track maintenance vehicles.</span>
+
+</figcaption>
+
+</figure>
+
+<figure style="text-align: center;">
+
+![](visita-tsea.jpg){width=80%}
+
+<figcaption>
+
+<span class="lang-pt">Fig. 2 — Visita à TSEA: a turma diante de um transformador de potência.</span><span class="lang-en">Fig. 2 — Visit to TSEA: the class in front of a power transformer.</span>
+
+</figcaption>
+
+</figure>
+
+<span class="lang-pt">Agradeço ao MetrôBH e à TSEA pela receptividade e pela abertura em receber os alunos, e às equipes que dedicaram o seu tempo a nos mostrar o dia a dia de cada operação.</span><span class="lang-en">I thank MetrôBH and TSEA for their warm welcome and openness in hosting the students, and the teams who took the time to show us the day-to-day of each operation.</span>
+
+<!--Include social share buttons-->
+
+{{< include /files/includes/_socialshare.qmd >}}
